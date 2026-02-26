@@ -1,0 +1,70 @@
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.csproj.AssemblyReference.cache
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\DefaultBindingView.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneTimeBindingView.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneWayBindingView.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TriggersView.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TwoWayBindingView.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1_MarkupCompile.cache
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1_MarkupCompile.lref
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.exe
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.deps.json
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.runtimeconfig.json
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.dll
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.pdb
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\DefaultBindingView.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneTimeBindingView.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneWayBindingView.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TriggersView.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TwoWayBindingView.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.g.resources
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.AssemblyInfoInputs.cache
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.AssemblyInfo.cs
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.csproj.CoreCompileInputs.cache
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.csproj.Up2Date
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.dll
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\refint\Lab_1.dll
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.pdb
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.genruntimeconfig.cache
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\ref\Lab_1.dll
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.csproj.AssemblyReference.cache
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\DefaultBindingView.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneTimeBindingView.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneWayBindingView.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TriggersView.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TwoWayBindingView.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1_MarkupCompile.cache
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1_MarkupCompile.lref
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.dll
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\refint\Lab_1.dll
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.pdb
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.exe
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.deps.json
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.runtimeconfig.json
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.dll
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\bin\Debug\net10.0-windows\Lab_1.pdb
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\DefaultBindingView.baml
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneTimeBindingView.baml
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\OneWayBindingView.baml
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TriggersView.baml
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Views\TwoWayBindingView.baml
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.g.resources
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.AssemblyInfoInputs.cache
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.AssemblyInfo.cs
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.csproj.CoreCompileInputs.cache
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.csproj.Up2Date
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.genruntimeconfig.cache
+C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\ref\Lab_1.dll
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Theme.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\App.baml
