@@ -1,28 +1,27 @@
-using CommunityToolkit.Mvvm.ComponentModel;
+using System.ComponentModel;
 
 namespace Lab_1.ViewModels
 {
     /// <summary>
     /// ViewModel для демонстрации триггеров
-    /// Использует CommunityToolkit.MVVM с атрибутом [ObservableProperty]
+    /// Без использования CommunityToolkit.MVVM
     /// </summary>
-    public partial class TriggersViewModel : BaseViewModel
+    public class TriggersViewModel : BaseViewModel
     {
-        /// <summary>
-        /// Поле для флага доступности элементов управления
-        /// </summary>
-        [ObservableProperty]
         private bool _isEnabled = true;
 
-        /// <summary>
-        /// Поле для хранения текстового значения
-        /// </summary>
         private string _text = string.Empty;
 
-        /// <summary>
-        /// Поле для хранения числового значения
-        /// </summary>
         private double _value = 0;
+
+        /// <summary>
+        /// Получает или устанавливает флаг, включающий или отключающий элемент управления
+        /// </summary>
+        public bool IsEnabled
+        {
+            get => _isEnabled;
+            set => SetProperty(ref _isEnabled, value);
+        }
 
         /// <summary>
         /// Текстовое значение для демонстрации триггеров на основе текста

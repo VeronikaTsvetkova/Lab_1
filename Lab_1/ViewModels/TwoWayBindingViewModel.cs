@@ -1,73 +1,115 @@
-using CommunityToolkit.Mvvm.ComponentModel;
-using CommunityToolkit.Mvvm.Input;
+using System.Windows.Input;
 
 namespace Lab_1.ViewModels
 {
     /// <summary>
     /// ViewModel для демонстрации двухсторонней привязки
-    /// Использует CommunityToolkit.MVVM с атрибутом [ObservableProperty]
+    /// Без использования CommunityToolkit.MVVM
     /// </summary>
-    public partial class TwoWayBindingViewModel : BaseViewModel
+    public class TwoWayBindingViewModel : BaseViewModel
     {
-        /// <summary>
-        /// Поле для первого текстового значения
-        /// </summary>
-        [ObservableProperty]
-        [NotifyPropertyChangedFor(nameof(DisplayText))]
-        [NotifyPropertyChangedFor(nameof(CharacterCount))]
-  
         private string _firstText = "Привет";
 
-        /// <summary>
-        /// Поле для второго текстового значения
-        /// </summary>
-        [ObservableProperty]
-        [NotifyPropertyChangedFor(nameof(DisplayText))]
-        [NotifyPropertyChangedFor(nameof(CharacterCount))]
- 
         private string _secondText = "Мир";
 
         /// <summary>
-        /// Вычисляемое свойство, объединяющее два текстовых значения
+        /// Получает или устанавливает первое текстовое значение
+        /// При изменении вызывает уведомление об изменении свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
+        /// </summary>
+        public string FirstText
+        {
+            get => _firstText;
+            set
+            {
+                if (SetProperty(ref _firstText, value))
+                {
+                    OnPropertyChanged(nameof(DisplayText));
+                    OnPropertyChanged(nameof(CharacterCount));
+                }
+            }
+        }
+
+        /// <summary>
+        /// Получает или устанавливает второе текстовое значение
+        /// При изменении вызывает уведомление об изменении свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
+        /// </summary>
+        public string SecondText
+        {
+            get => _secondText;
+            set
+            {
+                if (SetProperty(ref _secondText, value))
+                {
+                    OnPropertyChanged(nameof(DisplayText));
+                    OnPropertyChanged(nameof(CharacterCount));
+                }
+            }
+        }
+
+        /// <summary>
+        /// Получает объединённую строку из <see cref="FirstText"/> и <see cref="SecondText"/>, разделённых пробелом
         /// </summary>
         public string DisplayText => $"{FirstText} {SecondText}";
 
         /// <summary>
-        /// Вычисляемое свойство, возвращающее длину объединенного текста
+        /// Получает количество символов в <see cref="DisplayText"/>
         /// </summary>
         public int CharacterCount => DisplayText.Length;
 
+        /// <summary>
+        /// Команда для обмена значениями между <see cref="FirstText"/> и <see cref="SecondText"/>
+        /// При выполнении вызывает метод <see cref="SwapText"/>
+        /// </summary>
+        public ICommand SwapTextCommand { get; }
 
         /// <summary>
-        /// Команда для обмена текстовых значений местами
+        /// Команда для очистки обоих текстовых полей
+        /// При выполнении вызывает метод <see cref="Clear"/>
         /// </summary>
-        [RelayCommand]
-        private void SwapText()
+        public ICommand ClearCommand { get; }
+
+        /// <summary>
+        /// Команда для установки примера текста в оба поля
+        /// При выполнении вызывает метод <see cref="SetExample"/>
+        /// </summary>
+        public ICommand SetExampleCommand { get; }
+
+        /// <summary>
+        /// Инициализация нового экземпляра класса <see cref="TwoWayBindingViewModel"/>
+        /// Создание команд <see cref="SwapTextCommand"/>, <see cref="ClearCommand"/> и <see cref="SetExampleCommand"/>
+        /// </summary>
+        public TwoWayBindingViewModel()
         {
-            (FirstText, SecondText) = (SecondText, FirstText);
-          
+            SwapTextCommand = new RelayCommand(SwapText);
+            ClearCommand = new RelayCommand(Clear);
+            SetExampleCommand = new RelayCommand(SetExample);
         }
 
         /// <summary>
-        /// Команда для очистки текстовых полей
+        /// Обменивает значения свойств <see cref="FirstText"/> и <see cref="SecondText"/>
+        /// Использует кортеж для одновременного присваивания
         /// </summary>
-        [RelayCommand]
+        private void SwapText()
+        {
+            (FirstText, SecondText) = (SecondText, FirstText);
+        }
+
+        /// <summary>
+        /// Очищает оба текстовых поля, устанавливая <see cref="FirstText"/> и <see cref="SecondText"/> в пустую строку
+        /// </summary>
         private void Clear()
         {
             FirstText = string.Empty;
             SecondText = string.Empty;
-        
         }
 
         /// <summary>
-        /// Команда для установки примера текста
+        /// Устанавливает пример текста: <see cref="FirstText"/> = "Завершение", <see cref="SecondText"/> = "работы"
         /// </summary>
-        [RelayCommand]
         private void SetExample()
         {
             FirstText = "Завершение";
             SecondText = "работы";
- 
         }
 
     }
