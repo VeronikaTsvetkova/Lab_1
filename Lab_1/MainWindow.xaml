@@ -5,8 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Lab_1"
         xmlns:views="clr-namespace:Lab_1.Views"
+        xmlns:loc="clr-namespace:Lab_1.Localization"
         mc:Ignorable="d"
-        Title="{DynamicResource MainWindow_Title}" Height="600" Width="1000">
+        Title="{loc:Loc MainWindow_Title}" Height="600" Width="1000">
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -15,30 +16,30 @@
 
         <DockPanel Grid.Row="0" Margin="16,12,16,0">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
-                <TextBlock Text="{DynamicResource MainWindow_LanguageLabel}" VerticalAlignment="Center"/>
+                <TextBlock Text="{loc:Loc MainWindow_LanguageLabel}" VerticalAlignment="Center"/>
                 <ComboBox x:Name="LanguageCombo" Width="160" Margin="8,0,20,0"
                           SelectionChanged="LanguageCombo_OnSelectionChanged">
-                    <ComboBoxItem Tag="ru-RU" Content="{DynamicResource MainWindow_Language_Russian}" IsSelected="True"/>
-                    <ComboBoxItem Tag="en-US" Content="{DynamicResource MainWindow_Language_English}"/>
+                    <ComboBoxItem Tag="ru-RU" Content="{loc:Loc MainWindow_Language_Russian}" IsSelected="True"/>
+                    <ComboBoxItem Tag="en-US" Content="{loc:Loc MainWindow_Language_English}"/>
                 </ComboBox>
-                
+             
             </StackPanel>
         </DockPanel>
 
         <TabControl Grid.Row="1" Margin="16">
-            <TabItem Header="{DynamicResource MainWindow_Tab_DefaultBinding}">
+            <TabItem Header="{loc:Loc MainWindow_Tab_DefaultBinding}">
                 <views:DefaultBindingView/>
             </TabItem>
-            <TabItem Header="{DynamicResource MainWindow_Tab_TwoWayBinding}">
+            <TabItem Header="{loc:Loc MainWindow_Tab_TwoWayBinding}">
                 <views:TwoWayBindingView/>
             </TabItem>
-            <TabItem Header="{DynamicResource MainWindow_Tab_OneTimeBinding}">
+            <TabItem Header="{loc:Loc MainWindow_Tab_OneTimeBinding}">
                 <views:OneTimeBindingView/>
             </TabItem>
-            <TabItem Header="{DynamicResource MainWindow_Tab_OneWayBinding}">
+            <TabItem Header="{loc:Loc MainWindow_Tab_OneWayBinding}">
                 <views:OneWayBindingView/>
             </TabItem>
-            <TabItem Header="{DynamicResource MainWindow_Tab_Triggers}">
+            <TabItem Header="{loc:Loc MainWindow_Tab_Triggers}">
                 <views:TriggersView/>
             </TabItem>
         </TabControl>

@@ -11,9 +11,8 @@ namespace Lab_1.ViewModels
     /// </summary>
     public class TwoWayBindingViewModel : BaseViewModel
     {
-        private string _firstText = LocalizationManager.GetString("TwoWay_FirstText");
-        private string _secondText = LocalizationManager.GetString("TwoWay_SecondText");
-
+        private string _firstText = LocalizationManager.Instance["TwoWay_FirstText"];
+        private string _secondText = LocalizationManager.Instance["TwoWay_SecondText"];
         /// <summary>
         /// Получает или задаёт первый текст
         /// При изменении вызов обновления свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
@@ -30,8 +29,7 @@ namespace Lab_1.ViewModels
                 }
             }
         }
-
-        /// <summary>
+        // <summary>
         /// Получает или задаёт второй текст
         /// При изменении вызов обновления свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
         /// </summary>
@@ -47,33 +45,27 @@ namespace Lab_1.ViewModels
                 }
             }
         }
-
         /// <summary>
         /// Возвращает объединённую строку из <see cref="FirstText"/> и <see cref="SecondText"/> через пробел
         /// Используется для отображения в интерфейсе
         /// </summary>
         public string DisplayText => $"{FirstText} {SecondText}";
-
         /// <summary>
         /// Возвращает общее количество символов в <see cref="DisplayText"/>
         /// </summary>
         public int CharacterCount => DisplayText.Length;
-
         /// <summary>
         /// Команда для обмена значениями между <see cref="FirstText"/> и <see cref="SecondText"/>
         /// </summary>
         public ICommand SwapTextCommand { get; }
-
         /// <summary>
         /// Команда для очистки обоих текстовых полей
         /// </summary>
         public ICommand ClearCommand { get; }
-
         /// <summary>
         /// Команда для установки примера текста из локализованных ресурсов
         /// </summary>
         public ICommand SetExampleCommand { get; }
-
         /// <summary>
         /// Инициализация нового экземпляра класса <see cref="TwoWayBindingViewModel"/>
         /// Создание команд и подписка на событие изменения языка для обновления текстов
@@ -84,13 +76,12 @@ namespace Lab_1.ViewModels
             ClearCommand = new RelayCommand(Clear);
             SetExampleCommand = new RelayCommand(SetExample);
 
-            LocalizationManager.CultureChanged += (_, __) =>
+            LocalizationManager.Instance.CultureChanged += (_, __) =>
             {
-                FirstText = LocalizationManager.GetString("TwoWay_FirstText");
-                SecondText = LocalizationManager.GetString("TwoWay_SecondText");
+                FirstText = LocalizationManager.Instance["TwoWay_FirstText"];
+                SecondText = LocalizationManager.Instance["TwoWay_SecondText"];
             };
         }
-
         /// <summary>
         /// Выполнение обмена значениями между <see cref="FirstText"/> и <see cref="SecondText"/>
         /// </summary>
@@ -98,7 +89,6 @@ namespace Lab_1.ViewModels
         {
             (FirstText, SecondText) = (SecondText, FirstText);
         }
-
         /// <summary>
         /// Очищает оба текстовых поля, устанавливая пустые строки
         /// </summary>
@@ -107,14 +97,13 @@ namespace Lab_1.ViewModels
             FirstText = string.Empty;
             SecondText = string.Empty;
         }
-
         /// <summary>
         /// Установка примера текста из локализованных ресурсов с использованием ключей "TwoWay_SetExample_First" и "TwoWay_SetExample_Second"
         /// </summary>
         private void SetExample()
         {
-            FirstText = LocalizationManager.GetString("TwoWay_SetExample_First");
-            SecondText = LocalizationManager.GetString("TwoWay_SetExample_Second");
+            FirstText = LocalizationManager.Instance["TwoWay_SetExample_First"];
+            SecondText = LocalizationManager.Instance["TwoWay_SetExample_Second"];
         }
     }
 }

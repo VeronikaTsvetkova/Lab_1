@@ -12,6 +12,11 @@
         },
         "runtime": {
           "Lab_1.dll": {}
+        },
+        "resources": {
+          "en/Lab_1.resources.dll": {
+            "locale": "en"
+          }
         }
       },
       "CommunityToolkit.Mvvm/8.4.0": {

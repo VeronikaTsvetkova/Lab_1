@@ -18,7 +18,7 @@ namespace Lab_1.Views
 
         private void ChangeDirectSource_Click(object sender, RoutedEventArgs e)
         {
-            DirectSourceTextBox.Text = LocalizationManager.GetString("OneWay_ChangedText");
+            DirectSourceTextBox.Text = LocalizationManager.Instance["OneWay_ChangedText"];
         }
     }
 }

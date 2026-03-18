@@ -18,9 +18,8 @@ namespace Lab_1
         {
             if (LanguageCombo.SelectedItem is ComboBoxItem item && item.Tag is string cultureName)
             {
-                LocalizationManager.ApplyCulture(cultureName);
+                LocalizationManager.Instance.SetCulture(cultureName);
             }
-        }
-
+        }    
     }
 }

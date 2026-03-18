@@ -15,7 +15,7 @@ namespace Lab_1.ViewModels
         public event PropertyChangedEventHandler? PropertyChanged;
 
         /// <summary>
-        /// Вызывает событие <see cref="PropertyChanged"/> для указанного свойства
+        /// Вызов события <see cref="PropertyChanged"/> для указанного свойства
         /// </summary>
         protected virtual void OnPropertyChanged([CallerMemberName] string? propertyName = null)
         {
@@ -26,7 +26,7 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Устанавка значения поля и вызов события <see cref="PropertyChanged"/>, если новое значение отличается от текущего
+        /// Установка значения поля и вызов события <see cref="PropertyChanged"/>, если новое значение отличается от текущего
         /// </summary>
         protected bool SetProperty<T>(ref T field, T value, [CallerMemberName] string? propertyName = null)
         {

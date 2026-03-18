@@ -11,7 +11,7 @@ namespace Lab_1
         protected override void OnStartup(StartupEventArgs e)
         {
             base.OnStartup(e);
-            LocalizationManager.ApplyCulture("ru-RU");
+            LocalizationManager.Instance.SetCulture("ru-RU");
         }
     }
 

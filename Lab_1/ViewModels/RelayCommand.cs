@@ -25,7 +25,7 @@ namespace Lab_1.ViewModels
         public bool CanExecute(object? parameter) => _canExecute?.Invoke() ?? true;
 
         /// <summary>
-        /// Выполнение действия, связанного с командой
+        /// Выполняет действие, связанное с командой
         /// </summary>
         public void Execute(object? parameter) => _execute();
 
@@ -35,7 +35,7 @@ namespace Lab_1.ViewModels
         public event EventHandler? CanExecuteChanged;
 
         /// <summary>
-        /// Вызов события <see cref="CanExecuteChanged"/>, уведомляя о необходимости повторного вызова <see cref="CanExecute"/>
+        /// Вызывает событие <see cref="CanExecuteChanged"/>, уведомляя о необходимости повторного вызова <see cref="CanExecute"/>
         /// </summary>
         public void RaiseCanExecuteChanged() => CanExecuteChanged?.Invoke(this, EventArgs.Empty);
     }

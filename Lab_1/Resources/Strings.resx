@@ -1,0 +1,307 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>Лабораторная работа 1</value>
+  </data>
+  <data name="MainWindow_Tab_DefaultBinding" xml:space="preserve">
+    <value>Привязка по умолчанию</value>
+  </data>
+  <data name="MainWindow_Tab_TwoWayBinding" xml:space="preserve">
+    <value>Двухсторонняя привязка</value>
+  </data>
+  <data name="MainWindow_Tab_OneTimeBinding" xml:space="preserve">
+    <value>Одноразовая привязка</value>
+  </data>
+  <data name="MainWindow_Tab_OneWayBinding" xml:space="preserve">
+    <value>Односторонняя привязка</value>
+  </data>
+  <data name="MainWindow_Tab_Triggers" xml:space="preserve">
+    <value>Триггеры</value>
+  </data>
+  <data name="MainWindow_LanguageLabel" xml:space="preserve">
+    <value>Язык:</value>
+  </data>
+  <data name="MainWindow_Language_Russian" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="MainWindow_Language_English" xml:space="preserve">
+    <value>Английский</value>
+  </data>
+  <data name="MainWindow_ShowMessageButton" xml:space="preserve">
+    <value>Показать сообщение</value>
+  </data>
+  <data name="MainWindow_MessageTitle" xml:space="preserve">
+    <value>Сообщение</value>
+  </data>
+  <data name="MainWindow_MessageBody" xml:space="preserve">
+    <value>Переключение языка работает динамически.</value>
+  </data>
+  <data name="DefaultBinding_Title" xml:space="preserve">
+    <value>Привязка по умолчанию</value>
+  </data>
+  <data name="DefaultBinding_Example1_Title" xml:space="preserve">
+    <value>Пример 1: Прямая привязка к элементам интерфейса</value>
+  </data>
+  <data name="DefaultBinding_Label_TextBox" xml:space="preserve">
+    <value>Текстовое поле:</value>
+  </data>
+  <data name="DefaultBinding_Label_LabelBound" xml:space="preserve">
+    <value>Метка (привязана к TextBox):</value>
+  </data>
+  <data name="DefaultBinding_Example2_Title" xml:space="preserve">
+    <value>Пример 2: Привязка через ViewModel</value>
+  </data>
+  <data name="DefaultBinding_Label_TextBoxInt" xml:space="preserve">
+    <value>Текстовое поле (int):</value>
+  </data>
+  <data name="DefaultBinding_Label_CheckBox" xml:space="preserve">
+    <value>Флажок:</value>
+  </data>
+  <data name="DefaultBinding_Label_ValuesHeader" xml:space="preserve">
+    <value>Отображение значений:</value>
+  </data>
+  <data name="DefaultBinding_Value_TextLabel" xml:space="preserve">
+    <value>Текст:</value>
+  </data>
+  <data name="DefaultBinding_Value_NumberLabel" xml:space="preserve">
+    <value>Число:</value>
+  </data>
+  <data name="DefaultBinding_Value_IsCheckedLabel" xml:space="preserve">
+    <value>Выбрано:</value>
+  </data>
+  <data name="OneTime_Title" xml:space="preserve">
+    <value>Одноразовая привязка</value>
+  </data>
+  <data name="OneTime_Description" xml:space="preserve">
+    <value>Одноразовая привязка загружает значение только один раз при инициализации и не обновляется при изменении источника.</value>
+  </data>
+  <data name="OneTime_Example1_Title" xml:space="preserve">
+    <value>Пример 1: Прямая одноразовая привязка</value>
+  </data>
+  <data name="OneTime_Label_TextBox" xml:space="preserve">
+    <value>Текстовое поле:</value>
+  </data>
+  <data name="OneTime_TextBox_InitialValue" xml:space="preserve">
+    <value>Начальное значение</value>
+  </data>
+  <data name="OneTime_Label_LabelOneTime" xml:space="preserve">
+    <value>Метка (OneTime):</value>
+  </data>
+  <data name="OneTime_Note_TextBoxNoUpdate" xml:space="preserve">
+    <value>Если изменить значение в TextBox, Label не изменится.</value>
+  </data>
+  <data name="OneTime_Example2_Title" xml:space="preserve">
+    <value>Пример 2: Одноразовая привязка через ViewModel</value>
+  </data>
+  <data name="OneTime_Button_ChangeValues" xml:space="preserve">
+    <value>Изменить значения в ViewModel</value>
+  </data>
+  <data name="OneTime_Note_NoUpdate" xml:space="preserve">
+    <value>Элементы с OneTime привязкой не обновятся!</value>
+  </data>
+  <data name="OneWay_Title" xml:space="preserve">
+    <value>Односторонняя привязка</value>
+  </data>
+  <data name="OneWay_Description" xml:space="preserve">
+    <value>Сравнение двух подходов: прямая привязка между элементами и привязка через ViewModel.</value>
+  </data>
+  <data name="OneWay_Group_DirectBinding" xml:space="preserve">
+    <value>1. Прямая привязка</value>
+  </data>
+  <data name="OneWay_Direct_Description" xml:space="preserve">
+    <value>Привязка напрямую от одного элемента UI к другому через ElementName.</value>
+  </data>
+  <data name="OneWay_Label_TextBox" xml:space="preserve">
+    <value>Текстовое поле:</value>
+  </data>
+  <data name="OneWay_Label_TextBlock" xml:space="preserve">
+    <value>Текстовый блок:</value>
+  </data>
+  <data name="OneWay_Direct_TextBox_InitialText" xml:space="preserve">
+    <value>Прямой текст</value>
+  </data>
+  <data name="OneWay_Button_ChangeInCode" xml:space="preserve">
+    <value>Изменить в коде</value>
+  </data>
+  <data name="OneWay_Group_MvvmBinding" xml:space="preserve">
+    <value>2. Привязка через MVVM</value>
+  </data>
+  <data name="OneWay_Button_ChangeViaViewModel" xml:space="preserve">
+    <value>Изменить через ViewModel</value>
+  </data>
+  <data name="TwoWay_Title" xml:space="preserve">
+    <value>Двухсторонняя привязка</value>
+  </data>
+  <data name="TwoWay_Description" xml:space="preserve">
+    <value>Двухсторонняя привязка позволяет синхронизировать данные в обе стороны.</value>
+  </data>
+  <data name="TwoWay_Example1_Title" xml:space="preserve">
+    <value>Пример 1: Прямая двусторонняя привязка между элементами</value>
+  </data>
+  <data name="TwoWay_Label_TextBox1" xml:space="preserve">
+    <value>Текстовое поле 1:</value>
+  </data>
+  <data name="TwoWay_Label_TextBox2TwoWay" xml:space="preserve">
+    <value>Текстовое поле 2 (TwoWay привязка):</value>
+  </data>
+  <data name="TwoWay_Example2_Title" xml:space="preserve">
+    <value>Пример 2: Двухсторонняя привязка через ViewModel</value>
+  </data>
+  <data name="TwoWay_Group_TextBox1" xml:space="preserve">
+    <value>Текстовое поле 1</value>
+  </data>
+  <data name="TwoWay_Group_TextBox2" xml:space="preserve">
+    <value>Текстовое поле 2</value>
+  </data>
+  <data name="TwoWay_Group_CombinedText" xml:space="preserve">
+    <value>Объединенный текст</value>
+  </data>
+  <data name="TwoWay_Button_Swap" xml:space="preserve">
+    <value>Поменять местами</value>
+  </data>
+  <data name="TwoWay_Button_Clear" xml:space="preserve">
+    <value>Очистить</value>
+  </data>
+  <data name="TwoWay_Button_FillExample" xml:space="preserve">
+    <value>Заполнить примером</value>
+  </data>
+  <data name="Triggers_Title" xml:space="preserve">
+    <value>Триггеры</value>
+  </data>
+  <data name="Triggers_Description" xml:space="preserve">
+    <value>Триггеры позволяют изменять свойства элементов при определенных условиях...</value>
+  </data>
+  <data name="Triggers_Section_PropertyTrigger" xml:space="preserve">
+    <value>1. Триггеры свойства</value>
+  </data>
+  <data name="Triggers_Button_HoverCursor" xml:space="preserve">
+    <value>Навести курсор</value>
+  </data>
+  <data name="Triggers_Section_DataTrigger" xml:space="preserve">
+    <value>2. Триггеры данных</value>
+  </data>
+  <data name="Triggers_Checkbox_EnableButton" xml:space="preserve">
+    <value>Включить кнопку</value>
+  </data>
+  <data name="Triggers_Button_Button" xml:space="preserve">
+    <value>Кнопка</value>
+  </data>
+  <data name="Triggers_Section_MultiTrigger" xml:space="preserve">
+    <value>3. Множественный триггер</value>
+  </data>
+  <data name="Triggers_Button_HoverFocus" xml:space="preserve">
+    <value>Навести + Фокус</value>
+  </data>
+  <data name="Triggers_Section_EventTrigger" xml:space="preserve">
+    <value>4. Триггеры события</value>
+  </data>
+  <data name="Triggers_Section_MultiDataTrigger" xml:space="preserve">
+    <value>5. Множественный триггер данных</value>
+  </data>
+  <data name="Triggers_Label_Value" xml:space="preserve">
+    <value>Значение:</value>
+  </data>
+  <data name="Triggers_Label_Text" xml:space="preserve">
+    <value>Текст:</value>
+  </data>
+  <data name="Triggers_Instructions" xml:space="preserve">
+    <value>Установите Slider на 50 и введите 'Триггер' в TextBox.</value>
+  </data>
+  <data name="Triggers_ActivatedMessage" xml:space="preserve">
+    <value>✓ ТРИГГЕР АКТИВИРОВАН! Оба условия выполнены!</value>
+  </data>
+  <data name="Triggers_TriggerWord" xml:space="preserve">
+    <value>Триггер</value>
+  </data>
+  <data name="DefaultBinding_DefaultText" xml:space="preserve">
+    <value>Значение по умолчанию</value>
+  </data>
+  <data name="OneTime_InitialValue" xml:space="preserve">
+    <value>Это значение загружается один раз</value>
+  </data>
+  <data name="OneTime_StaticText" xml:space="preserve">
+    <value>Статический текст</value>
+  </data>
+  <data name="OneTime_ChangedValue" xml:space="preserve">
+    <value>Измененное значение</value>
+  </data>
+  <data name="OneTime_NewStaticText" xml:space="preserve">
+    <value>Новый статический текст</value>
+  </data>
+  <data name="OneWay_SourceText" xml:space="preserve">
+    <value>Текст из ViewModel</value>
+  </data>
+  <data name="OneWay_ChangedText" xml:space="preserve">
+    <value>Привет</value>
+  </data>
+  <data name="TwoWay_FirstText" xml:space="preserve">
+    <value>Привет</value>
+  </data>
+  <data name="TwoWay_SecondText" xml:space="preserve">
+    <value>Мир</value>
+  </data>
+  <data name="TwoWay_SetExample_First" xml:space="preserve">
+    <value>Завершение</value>
+  </data>
+  <data name="TwoWay_SetExample_Second" xml:space="preserve">
+    <value>работы</value>
+  </data>
+</root>

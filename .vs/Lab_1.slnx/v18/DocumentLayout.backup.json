@@ -3,96 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\onetimebindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\onetimebindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\defaultbindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\defaultbindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\localization\\localizationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\localization\\localizationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\localization\\locextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\localization\\locextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\twowaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\twowaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\localization\\triggertextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\localization\\triggertextconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\triggersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\triggersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\onewaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\onewaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\resources\\strings.en.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\resources\\strings.en.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\onewaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\onewaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\resources\\strings.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\resources\\strings.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\defaultbindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\defaultbindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\theme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\theme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\defaultbindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\defaultbindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\onetimebindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\onetimebindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\twowaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\twowaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\onewaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\onewaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\triggersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\triggersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\triggersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\triggersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\viewmodels\\twowaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\viewmodels\\twowaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\onetimebindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\onetimebindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\onewaybindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\onewaybindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\onetimebindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\onetimebindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\triggersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\triggersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\views\\defaultbindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\views\\defaultbindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|c:\\users\\veronika\\desktop\\2 \u043A\u0443\u0440\u0441\\lab_1\\lab_1\\lab_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{61939916-71E1-DCBC-DFE4-59BE98DBB697}|Lab_1\\Lab_1.csproj|solutionrelative:lab_1\\lab_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -102,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 41,
+          "SelectedChildIndex": 29,
           "Children": [
             {
               "$type": "Bookmark",
@@ -206,45 +170,70 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Strings.en.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Resources\\Strings.en.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\Resources\\Strings.en.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Resources\\Strings.en.xaml",
-              "RelativeToolTip": "Lab_1\\Resources\\Strings.en.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-18T18:25:43.054Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "LocalizationManager.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\LocalizationManager.cs",
-              "RelativeDocumentMoniker": "Lab_1\\Localization\\LocalizationManager.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\LocalizationManager.cs",
-              "RelativeToolTip": "Lab_1\\Localization\\LocalizationManager.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAYwBYAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-18T18:25:37.172Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RelayCommand.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\RelayCommand.cs",
-              "RelativeDocumentMoniker": "Lab_1\\ViewModels\\RelayCommand.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\RelayCommand.cs",
-              "RelativeToolTip": "Lab_1\\ViewModels\\RelayCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T19:56:14.614Z",
+              "Title": "Strings.resx",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Resources\\Strings.resx",
+              "RelativeDocumentMoniker": "Lab_1\\Resources\\Strings.resx",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Resources\\Strings.resx",
+              "RelativeToolTip": "Lab_1\\Resources\\Strings.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-20T11:39:08.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "DefaultBindingView.xaml",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\DefaultBindingView.xaml",
+              "RelativeDocumentMoniker": "Lab_1\\Views\\DefaultBindingView.xaml",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\DefaultBindingView.xaml",
+              "RelativeToolTip": "Lab_1\\Views\\DefaultBindingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-20T11:38:50.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TriggerTextConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\TriggerTextConverter.cs",
+              "RelativeDocumentMoniker": "Lab_1\\Localization\\TriggerTextConverter.cs",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\TriggerTextConverter.cs*",
+              "RelativeToolTip": "Lab_1\\Localization\\TriggerTextConverter.cs*",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:36:09.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LocExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\LocExtension.cs",
+              "RelativeDocumentMoniker": "Lab_1\\Localization\\LocExtension.cs",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\LocExtension.cs",
+              "RelativeToolTip": "Lab_1\\Localization\\LocExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:35:58.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LocalizationManager.cs",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\LocalizationManager.cs",
+              "RelativeDocumentMoniker": "Lab_1\\Localization\\LocalizationManager.cs",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Localization\\LocalizationManager.cs",
+              "RelativeToolTip": "Lab_1\\Localization\\LocalizationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T11:35:48.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\AssemblyInfo.cs",
               "RelativeDocumentMoniker": "Lab_1\\AssemblyInfo.cs",
@@ -252,138 +241,66 @@
               "RelativeToolTip": "Lab_1\\AssemblyInfo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T19:53:37.285Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T21:32:39.877Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\App.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\App.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\App.xaml",
-              "RelativeToolTip": "Lab_1\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-15T19:53:34.447Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "TwoWayBindingView.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\TwoWayBindingView.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\TwoWayBindingView.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\TwoWayBindingView.xaml",
-              "RelativeToolTip": "Lab_1\\Views\\TwoWayBindingView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-06T21:12:35.5Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Theme.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Theme.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\Theme.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Theme.xaml",
-              "RelativeToolTip": "Lab_1\\Theme.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-06T21:06:39.14Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "DefaultBindingView.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\DefaultBindingView.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\DefaultBindingView.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\DefaultBindingView.xaml",
-              "RelativeToolTip": "Lab_1\\Views\\DefaultBindingView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-04T19:43:01.492Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "OneTimeBindingView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneTimeBindingView.xaml.cs",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\OneTimeBindingView.xaml.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneTimeBindingView.xaml.cs",
-              "RelativeToolTip": "Lab_1\\Views\\OneTimeBindingView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:50:38.678Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 13,
               "Title": "OneTimeBindingView.xaml",
               "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneTimeBindingView.xaml",
               "RelativeDocumentMoniker": "Lab_1\\Views\\OneTimeBindingView.xaml",
               "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneTimeBindingView.xaml",
               "RelativeToolTip": "Lab_1\\Views\\OneTimeBindingView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-04T19:48:15.288Z"
+              "WhenOpened": "2026-03-18T20:53:59.723Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "OneWayBindingView.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneWayBindingView.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\OneWayBindingView.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneWayBindingView.xaml",
-              "RelativeToolTip": "Lab_1\\Views\\OneWayBindingView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-04T19:52:17.607Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "OneWayBindingView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneWayBindingView.xaml.cs",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\OneWayBindingView.xaml.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\OneWayBindingView.xaml.cs",
-              "RelativeToolTip": "Lab_1\\Views\\OneWayBindingView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:55:17.908Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "TriggersView.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\TriggersView.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\TriggersView.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\TriggersView.xaml",
-              "RelativeToolTip": "Lab_1\\Views\\TriggersView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-04T19:58:27.271Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "TwoWayBindingViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\TwoWayBindingViewModel.cs",
               "RelativeDocumentMoniker": "Lab_1\\ViewModels\\TwoWayBindingViewModel.cs",
               "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\TwoWayBindingViewModel.cs",
               "RelativeToolTip": "Lab_1\\ViewModels\\TwoWayBindingViewModel.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAADwv28AAABAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T20:29:06.103Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T20:29:16.631Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "TriggersViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\TriggersViewModel.cs",
               "RelativeDocumentMoniker": "Lab_1\\ViewModels\\TriggersViewModel.cs",
               "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\TriggersViewModel.cs",
               "RelativeToolTip": "Lab_1\\ViewModels\\TriggersViewModel.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAkwEsAAABdAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:58:21.269Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T20:28:05.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Lab_1\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "Lab_1\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T20:21:16.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DefaultBindingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
+              "RelativeDocumentMoniker": "Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
+              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
+              "RelativeToolTip": "Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T20:18:00.171Z"
             },
             {
               "$type": "Document",
@@ -393,96 +310,34 @@
               "RelativeDocumentMoniker": "Lab_1\\ViewModels\\OneWayBindingViewModel.cs",
               "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\OneWayBindingViewModel.cs",
               "RelativeToolTip": "Lab_1\\ViewModels\\OneWayBindingViewModel.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAQwC0AAABWAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCsAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:55:55.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T20:17:57.264Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
               "Title": "OneTimeBindingViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\OneTimeBindingViewModel.cs",
               "RelativeDocumentMoniker": "Lab_1\\ViewModels\\OneTimeBindingViewModel.cs",
               "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\OneTimeBindingViewModel.cs",
               "RelativeToolTip": "Lab_1\\ViewModels\\OneTimeBindingViewModel.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAQwDQAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwEkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:48:12.868Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-18T20:17:56.354Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DefaultBindingViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
-              "RelativeDocumentMoniker": "Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
-              "RelativeToolTip": "Lab_1\\ViewModels\\DefaultBindingViewModel.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAQwAYAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:47:06.197Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "BaseViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\BaseViewModel.cs",
               "RelativeDocumentMoniker": "Lab_1\\ViewModels\\BaseViewModel.cs",
               "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\ViewModels\\BaseViewModel.cs",
               "RelativeToolTip": "Lab_1\\ViewModels\\BaseViewModel.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBwAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T20:38:17.823Z",
+              "WhenOpened": "2026-03-18T20:15:16.861Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "TriggersView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\TriggersView.xaml.cs",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\TriggersView.xaml.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\TriggersView.xaml.cs",
-              "RelativeToolTip": "Lab_1\\Views\\TriggersView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:59:47.021Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "Lab_1\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\MainWindow.xaml",
-              "RelativeToolTip": "Lab_1\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-04T17:48:53.5Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "DefaultBindingView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\DefaultBindingView.xaml.cs",
-              "RelativeDocumentMoniker": "Lab_1\\Views\\DefaultBindingView.xaml.cs",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Views\\DefaultBindingView.xaml.cs",
-              "RelativeToolTip": "Lab_1\\Views\\DefaultBindingView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T19:45:40.628Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Lab_1.csproj",
-              "DocumentMoniker": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Lab_1.csproj",
-              "RelativeDocumentMoniker": "Lab_1\\Lab_1.csproj",
-              "ToolTip": "C:\\Users\\Veronika\\Desktop\\2 \u043A\u0443\u0440\u0441\\Lab_1\\Lab_1\\Lab_1.csproj",
-              "RelativeToolTip": "Lab_1\\Lab_1.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-04T18:18:34.818Z"
             }
           ]
         }

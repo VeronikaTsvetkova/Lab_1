@@ -1,67 +1,85 @@
-﻿using System.Globalization;
-using System.Windows;
+﻿using System.ComponentModel;
+using System.Globalization;
+using System.Resources;
 
 namespace Lab_1.Localization
 {
     /// <summary>
-    /// Предоставление управления локализацией для приложения
+    /// Предоставление управления локализацией для приложения 
+    /// Реализует интерфейс INotifyPropertyChanged для уведомления об изменении языка и локализованных строк
     /// </summary>
-    public static class LocalizationManager
+    public sealed class LocalizationManager : INotifyPropertyChanged
     {
         /// <summary>
-        /// Префикс, используемый для поиска файлов словарей ресурсов для различных культур
+        /// Единственный экземпляр класса LocalizationManager 
         /// </summary>
-        private const string DictionaryPrefix = "Resources/Strings.";
+        private static readonly LocalizationManager _instance = new();
 
         /// <summary>
-        /// Возникновение при изменении текущего языка
+        /// Менеджер ресурсов для доступа к локализованным строкам 
         /// </summary>
-        public static event EventHandler? CultureChanged;
+        private static readonly ResourceManager ResourceManager = new("Lab_1.Resources.Strings", typeof(LocalizationManager).Assembly);
 
         /// <summary>
-        /// Применение указанного языка к приложению путем загрузки соответствующего словаря ресурсов
+        /// Текущий язык приложения
+        /// По умолчанию установлен русский язык
         /// </summary>
-        public static void ApplyCulture(string cultureName)
+        private CultureInfo _language = new("ru-RU");
+
+        /// <summary>
+        /// Получение единственного экземпляра класса LocalizationManager
+        /// </summary>
+        public static LocalizationManager Instance => _instance;
+
+        /// <summary>
+        /// Событие, возникающее при изменении значения свойства
+        /// </summary>
+        public event PropertyChangedEventHandler? PropertyChanged;
+
+        /// <summary>
+        /// Событие, возникающее при изменении текущей культуры
+        /// </summary>
+        public event EventHandler? CultureChanged;
+
+        /// <summary>
+        /// Получает или задаёт текущий язык приложения
+        /// </summary>
+        public CultureInfo Language
         {
-            var cultureCode = ResolveCultureCode(cultureName);
-            var source = new Uri($"{DictionaryPrefix}{cultureCode}.xaml", UriKind.Relative);
-
-            var mergedDictionaries = Application.Current.Resources.MergedDictionaries;
-            var existing = mergedDictionaries
-                .FirstOrDefault(d => d.Source != null && d.Source.OriginalString.StartsWith(DictionaryPrefix, StringComparison.OrdinalIgnoreCase));
-
-            if (existing != null)
+            get => _language;
+            set
             {
-                mergedDictionaries.Remove(existing);
+                if (Equals(_language, value))
+                {
+                    return;
+                }
+
+                _language = value;
+                Thread.CurrentThread.CurrentCulture = value;
+                Thread.CurrentThread.CurrentUICulture = value;
+                PropertyChanged?.Invoke(this, new PropertyChangedEventArgs("Item[]"));
+                PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Language)));
+                CultureChanged?.Invoke(this, EventArgs.Empty);
             }
-
-            mergedDictionaries.Add(new ResourceDictionary { Source = source });
-            CultureChanged?.Invoke(null, EventArgs.Empty);
         }
 
         /// <summary>
-        /// Возвращение локализованной строки для указанного ключа ресурса
+        /// Индексатор для получения локализованной строки по ключу
         /// </summary>
-        public static string GetString(string key)
-        {
-            return Application.Current.TryFindResource(key) as string ?? $"!{key}!";
-        }
+        public string this[string key]
+            => ResourceManager.GetString(key, _language) ?? $"!{key}!";
 
         /// <summary>
-        /// по умолчанию возвращает "ru", если язык русский, иначе "en"
-        /// Если входной параметр равен null или состоит из пробелов,по умолчанию возвращается "ru"
+        /// Установка нового языка по его имени
         /// </summary>
-        private static string ResolveCultureCode(string cultureName)
+        public void SetCulture(string cultureName)
         {
             if (string.IsNullOrWhiteSpace(cultureName))
             {
-                return "ru";
+                return;
             }
 
-            var culture = new CultureInfo(cultureName);
-            return culture.TwoLetterISOLanguageName.Equals("ru", StringComparison.OrdinalIgnoreCase)
-                ? "ru"
-                : "en";
+            Language = new CultureInfo(cultureName);
         }
     }
 }

@@ -4,6 +4,7 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:local="clr-namespace:Lab_1.Views"
+             xmlns:loc="clr-namespace:Lab_1.Localization"
              mc:Ignorable="d"
              d:DesignHeight="450" d:DesignWidth="800">
     <ScrollViewer VerticalScrollBarVisibility="Auto" 
@@ -11,14 +12,14 @@
                   VerticalAlignment="Stretch"
                   HorizontalAlignment="Stretch">
         <StackPanel Margin="20">
-            <TextBlock Text="{DynamicResource OneTime_Title}" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+            <TextBlock Text="{loc:Loc OneTime_Title}" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
             
-            <TextBlock Text="{DynamicResource OneTime_Description}" 
+            <TextBlock Text="{loc:Loc OneTime_Description}" 
                        FontSize="14" Margin="0,0,0,20" TextWrapping="Wrap"/>
             
             <Separator Margin="0,0,0,20"/>
             
-            <TextBlock Text="{DynamicResource OneTime_Example1_Title}" 
+            <TextBlock Text="{loc:Loc OneTime_Example1_Title}" 
                        FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
             
             <Grid Margin="0,0,0,20">
@@ -31,18 +32,18 @@
                     <RowDefinition Height="Auto"/>
                 </Grid.RowDefinitions>
                 
-                <TextBlock Text="{DynamicResource OneTime_Label_TextBox}" 
+                <TextBlock Text="{loc:Loc OneTime_Label_TextBox}" 
                            Grid.Row="0" 
                            Grid.Column="0" 
                            VerticalAlignment="Center" 
                            Margin="0,5"/>
                 <TextBox Name="OneTimeSourceTextBox" 
-                        Text="{DynamicResource OneTime_TextBox_InitialValue}" 
+                        Text="{loc:Loc OneTime_TextBox_InitialValue}" 
                         Grid.Row="0" 
                         Grid.Column="1" 
                         Margin="5"/>
                 
-                <TextBlock Text="{DynamicResource OneTime_Label_LabelOneTime}" 
+                <TextBlock Text="{loc:Loc OneTime_Label_LabelOneTime}" 
                            Grid.Row="1" 
                            Grid.Column="0" 
                            VerticalAlignment="Center" 
@@ -53,12 +54,12 @@
                        Margin="5"/>
             </Grid>
             
-            <TextBlock Text="{DynamicResource OneTime_Note_TextBoxNoUpdate}" 
+            <TextBlock Text="{loc:Loc OneTime_Note_TextBoxNoUpdate}" 
                        FontStyle="Italic" Margin="0,0,0,20"/>
             
             <Separator Margin="0,0,0,20"/>
             
-            <TextBlock Text="{DynamicResource OneTime_Example2_Title}" 
+            <TextBlock Text="{loc:Loc OneTime_Example2_Title}" 
                        FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
             
             <Grid>
@@ -112,7 +113,7 @@
                            Background="LightGray" 
                            Padding="5"/>
                 
-                <Button Content="{DynamicResource OneTime_Button_ChangeValues}" 
+                <Button Content="{loc:Loc OneTime_Button_ChangeValues}" 
                         Grid.Row="3" 
                         Grid.Column="0" 
                         Grid.ColumnSpan="2" 
@@ -121,7 +122,7 @@
                         HorizontalAlignment="Left"/>
             </Grid>
             
-            <TextBlock Text="{DynamicResource OneTime_Note_NoUpdate}" 
+            <TextBlock Text="{loc:Loc OneTime_Note_NoUpdate}" 
                         FontStyle="Italic" Margin="0,20,0,0"/>
         </StackPanel>
     </ScrollViewer>

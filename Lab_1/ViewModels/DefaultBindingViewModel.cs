@@ -1,8 +1,7 @@
 ﻿using Lab_1.Localization;
 
-namespace Lab_1.ViewModels 
+namespace Lab_1.ViewModels
 {
-
     /// <summary>
     /// Модель представления для демонстрации базовых привязок данных 
     /// </summary>
@@ -12,30 +11,27 @@ namespace Lab_1.ViewModels
         /// Поле для хранения значения свойства <see cref="TextValue"/>
         /// Инициализация локализованной строкой по умолчанию
         /// </summary>
-        private string _textValue = LocalizationManager.GetString("DefaultBinding_DefaultText");
-
+        
+        private string _textValue = LocalizationManager.Instance["DefaultBinding_DefaultText"];
         /// <summary>
         /// Поле для хранения значения свойства <see cref="NumberValue"/>
         /// </summary>
         private int _numberValue = 42;
-
         /// <summary>
         /// Поле для хранения значения свойства <see cref="IsChecked"/>
         /// </summary>
         private bool _isChecked = true;
-
         /// <summary>
         /// Инициализация нового экземпляра класса <see cref="DefaultBindingViewModel"/>
         /// Подписка на событие изменения языка для обновления текстового свойства
         /// </summary>
         public DefaultBindingViewModel()
         {
-            LocalizationManager.CultureChanged += (_, __) =>
+            LocalizationManager.Instance.CultureChanged += (_, __) =>
             {
-                TextValue = LocalizationManager.GetString("DefaultBinding_DefaultText");
+                TextValue = LocalizationManager.Instance["DefaultBinding_DefaultText"];
             };
         }
-
         /// <summary>
         /// Получает или задаёт текстовое значение, отображаемое в интерфейсе
         /// При изменении вызов события PropertyChanged
@@ -45,7 +41,6 @@ namespace Lab_1.ViewModels
             get => _textValue;
             set => SetProperty(ref _textValue, value);
         }
-
         /// <summary>
         /// Получает или задаёт числовое значение
         /// При изменении вызов события PropertyChanged
@@ -55,7 +50,6 @@ namespace Lab_1.ViewModels
             get => _numberValue;
             set => SetProperty(ref _numberValue, value);
         }
-
         /// <summary>
         /// Получает или задаёт булево значение
         /// При изменении вызов события PropertyChanged
@@ -67,4 +61,3 @@ namespace Lab_1.ViewModels
         }
     }
 }
-

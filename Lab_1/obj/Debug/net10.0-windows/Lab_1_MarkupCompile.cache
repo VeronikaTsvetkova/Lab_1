@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
 C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\App.xaml
-9-298133442
+7-1349891857
 
-17-248113735
+19-1559663884
 2071627822013
-MainWindow.xaml;Resources\Strings.en.xaml;Resources\Strings.ru.xaml;Theme.xaml;Views\DefaultBindingView.xaml;Views\OneTimeBindingView.xaml;Views\OneWayBindingView.xaml;Views\TriggersView.xaml;Views\TwoWayBindingView.xaml;
+MainWindow.xaml;Theme.xaml;Views\DefaultBindingView.xaml;Views\OneTimeBindingView.xaml;Views\OneWayBindingView.xaml;Views\TriggersView.xaml;Views\TwoWayBindingView.xaml;
 
 False
 
