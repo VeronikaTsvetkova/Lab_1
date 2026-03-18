@@ -1,21 +1,44 @@
-using System.ComponentModel;
+﻿using Lab_1.Localization;
 
-namespace Lab_1.ViewModels
+namespace Lab_1.ViewModels 
 {
+
     /// <summary>
-    /// ViewModel для демонстрации привязки по умолчанию
-    /// Без использования CommunityToolkit.MVVM
+    /// Модель представления для демонстрации базовых привязок данных 
     /// </summary>
     public class DefaultBindingViewModel : BaseViewModel
     {
-        private string _textValue = "Значение по умолчанию";
+        /// <summary>
+        /// Поле для хранения значения свойства <see cref="TextValue"/>
+        /// Инициализация локализованной строкой по умолчанию
+        /// </summary>
+        private string _textValue = LocalizationManager.GetString("DefaultBinding_DefaultText");
 
+        /// <summary>
+        /// Поле для хранения значения свойства <see cref="NumberValue"/>
+        /// </summary>
         private int _numberValue = 42;
 
+        /// <summary>
+        /// Поле для хранения значения свойства <see cref="IsChecked"/>
+        /// </summary>
         private bool _isChecked = true;
 
         /// <summary>
-        /// Текстовое значение
+        /// Инициализация нового экземпляра класса <see cref="DefaultBindingViewModel"/>
+        /// Подписка на событие изменения языка для обновления текстового свойства
+        /// </summary>
+        public DefaultBindingViewModel()
+        {
+            LocalizationManager.CultureChanged += (_, __) =>
+            {
+                TextValue = LocalizationManager.GetString("DefaultBinding_DefaultText");
+            };
+        }
+
+        /// <summary>
+        /// Получает или задаёт текстовое значение, отображаемое в интерфейсе
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public string TextValue
         {
@@ -24,7 +47,8 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Числовое значение
+        /// Получает или задаёт числовое значение
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public int NumberValue
         {
@@ -33,7 +57,8 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Логический флаг
+        /// Получает или задаёт булево значение
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public bool IsChecked
         {
@@ -42,3 +67,4 @@ namespace Lab_1.ViewModels
         }
     }
 }
+

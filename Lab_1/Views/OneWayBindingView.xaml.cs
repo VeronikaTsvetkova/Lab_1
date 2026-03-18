@@ -1,6 +1,7 @@
-using Lab_1.ViewModels;
-using System.Windows;
+﻿using System.Windows;
 using System.Windows.Controls;
+using Lab_1.Localization;
+using Lab_1.ViewModels;
 
 namespace Lab_1.Views
 {
@@ -17,8 +18,7 @@ namespace Lab_1.Views
 
         private void ChangeDirectSource_Click(object sender, RoutedEventArgs e)
         {
-           
-            DirectSourceTextBox.Text = "HI";       
+            DirectSourceTextBox.Text = LocalizationManager.GetString("OneWay_ChangedText");
         }
     }
 }

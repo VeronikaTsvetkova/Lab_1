@@ -1,21 +1,32 @@
-using System.ComponentModel;
+﻿using Lab_1.Localization;
 
 namespace Lab_1.ViewModels
 {
     /// <summary>
-    /// ViewModel для демонстрации триггеров
-    /// Без использования CommunityToolkit.MVVM
+    /// Модель представления для демонстрации работы триггеров данных в WPF
+    /// Содержит свойства, значения которых используются для активации триггеров, а также вычисляемые свойства для проверки условий
     /// </summary>
     public class TriggersViewModel : BaseViewModel
     {
         private bool _isEnabled = true;
-
         private string _text = string.Empty;
-
         private double _value = 0;
 
         /// <summary>
-        /// Получает или устанавливает флаг, включающий или отключающий элемент управления
+        /// Инициализация нового экземпляра класса <see cref="TriggersViewModel"/>
+        /// Подписка на событие изменения языка для обновления вычисляемого свойства <see cref="IsTextTrigger"/>, которое зависит от локализованной строки
+        /// </summary>
+        public TriggersViewModel()
+        {
+            LocalizationManager.CultureChanged += (_, __) =>
+            {
+                OnPropertyChanged(nameof(IsTextTrigger));
+            };
+        }
+
+        /// <summary>
+        /// Получает или задаёт флаг, определяющий доступность элемента управления
+        /// Используется для демонстрации триггера, реагирующего на состояние "включено/выключено"
         /// </summary>
         public bool IsEnabled
         {
@@ -24,7 +35,8 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Текстовое значение для демонстрации триггеров на основе текста
+        /// Получает или задаёт текст, введённый пользователем
+        /// При изменении вызов обновления свойства <see cref="IsTextTrigger"/>, чтобы триггер мог отреагировать на совпадение с ключевым словом
         /// </summary>
         public string Text
         {
@@ -39,7 +51,8 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Числовое значение для демонстрации триггеров на основе числовых условий
+        /// Получает или задаёт числовое значение (например, положение ползунка)
+        /// При изменении вызов обновления свойства <see cref="IsValueFifty"/>, чтобы триггер мог сработать при достижении значения 50
         /// </summary>
         public double Value
         {
@@ -54,13 +67,14 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Флаг, указывающий, что значение Value приблизительно равно 50
+        /// Возвращает true, если округлённое значение <see cref="Value"/> равно 50
+        /// Используется в качестве условия для триггера данных
         /// </summary>
         public bool IsValueFifty => System.Math.Round(Value) == 50.0;
 
         /// <summary>
-        /// Флаг, указывающий, что текст равен "Триггер"
+        /// Возвращает true, если текст <see cref="Text"/> после удаления пробелов совпадает с ключевым словом, определённым в локализованных ресурсах ("Triggers_TriggerWord")
         /// </summary>
-        public bool IsTextTrigger => Text?.Trim() == "Триггер";
+        public bool IsTextTrigger => Text?.Trim() == LocalizationManager.GetString("Triggers_TriggerWord");
     }
 }

@@ -1,17 +1,22 @@
-using System.Windows.Input;
+﻿using System.Windows.Input;
+using Lab_1.Localization;
 
 namespace Lab_1.ViewModels
 {
     /// <summary>
-    /// ViewModel для демонстрации однонаправленной привязки (OneWay)
-    /// Без использования CommunityToolkit.MVVM
+    /// Модель представления для демонстрации однонаправленной привязки (OneWay Binding)
+    /// Содержит свойство SourceText, которое обновляется через команду
     /// </summary>
     public class OneWayBindingViewModel : BaseViewModel
     {
-        private string _sourceText = "Текст из ViewModel";
+        /// <summary>
+        /// Поле для хранения значения свойства <see cref="SourceText"/>
+        /// </summary>
+        private string _sourceText = LocalizationManager.GetString("OneWay_SourceText");
 
         /// <summary>
-        /// Получает или устанавливает текст, который служит источником данных для однонаправленной привязки
+        /// Получает или задаёт исходный текст, используемый для демонстрации однонаправленной привязки
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public string SourceText
         {
@@ -20,27 +25,29 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Команда для изменения значения свойства <see cref="SourceText"/>
-        /// При выполнении вызывает метод <see cref="ChangeText"/>
+        /// Команда, выполняющая метод <see cref="ChangeText"/> для изменения значения <see cref="SourceText"/>
         /// </summary>
         public ICommand ChangeTextCommand { get; }
 
         /// <summary>
         /// Инициализация нового экземпляра класса <see cref="OneWayBindingViewModel"/>
-        /// Создание команды <see cref="ChangeTextCommand"/>, связанной с методом <see cref="ChangeText"/>
+        /// Создание команды <see cref="ChangeTextCommand"/> и подписка на событие изменения культуры для обновления локализованного текста
         /// </summary>
         public OneWayBindingViewModel()
         {
             ChangeTextCommand = new RelayCommand(ChangeText);
+            LocalizationManager.CultureChanged += (_, __) =>
+            {
+                SourceText = LocalizationManager.GetString("OneWay_SourceText");
+            };
         }
 
         /// <summary>
-        /// Изменяет текст свойства <see cref="SourceText"/> на новое значение ("HI VM")
-        /// Метод вызывается командой <see cref="ChangeTextCommand"/>
+        /// Изменение значения <see cref="SourceText"/> на новую локализованную строку
         /// </summary>
         private void ChangeText()
         {
-            SourceText = $"HI VM";
+            SourceText = LocalizationManager.GetString("OneWay_ChangedText");
         }
     }
 }

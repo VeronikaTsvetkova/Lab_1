@@ -1,0 +1,92 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+  <sys:String x:Key="MainWindow_Title">Лабораторная работа 1</sys:String>
+  <sys:String x:Key="MainWindow_Tab_DefaultBinding">Привязка по умолчанию</sys:String>
+  <sys:String x:Key="MainWindow_Tab_TwoWayBinding">Двухсторонняя привязка</sys:String>
+  <sys:String x:Key="MainWindow_Tab_OneTimeBinding">Одноразовая привязка</sys:String>
+  <sys:String x:Key="MainWindow_Tab_OneWayBinding">Односторонняя привязка</sys:String>
+  <sys:String x:Key="MainWindow_Tab_Triggers">Триггеры</sys:String>
+  <sys:String x:Key="MainWindow_LanguageLabel">Язык:</sys:String>
+  <sys:String x:Key="MainWindow_Language_Russian">Русский</sys:String>
+  <sys:String x:Key="MainWindow_Language_English">Английский</sys:String>
+  <sys:String x:Key="MainWindow_ShowMessageButton">Показать сообщение</sys:String>
+  <sys:String x:Key="MainWindow_MessageTitle">Сообщение</sys:String>
+  <sys:String x:Key="MainWindow_MessageBody">Переключение языка работает динамически.</sys:String>
+
+  <sys:String x:Key="DefaultBinding_Title">Привязка по умолчанию</sys:String>
+  <sys:String x:Key="DefaultBinding_Example1_Title">Пример 1: Прямая привязка к элементам интерфейса</sys:String>
+  <sys:String x:Key="DefaultBinding_Label_TextBox">Текстовое поле:</sys:String>
+  <sys:String x:Key="DefaultBinding_Label_LabelBound">Метка (привязана к TextBox):</sys:String>
+  <sys:String x:Key="DefaultBinding_Example2_Title">Пример 2: Привязка через ViewModel</sys:String>
+  <sys:String x:Key="DefaultBinding_Label_TextBoxInt">Текстовое поле (int):</sys:String>
+  <sys:String x:Key="DefaultBinding_Label_CheckBox">Флажок:</sys:String>
+  <sys:String x:Key="DefaultBinding_Label_ValuesHeader">Отображение значений:</sys:String>
+  <sys:String x:Key="DefaultBinding_Value_TextLabel">Текст:</sys:String>
+  <sys:String x:Key="DefaultBinding_Value_NumberLabel">Число:</sys:String>
+  <sys:String x:Key="DefaultBinding_Value_IsCheckedLabel">Выбрано:</sys:String>
+
+  <sys:String x:Key="OneTime_Title">Одноразовая привязка</sys:String>
+  <sys:String x:Key="OneTime_Description">Одноразовая привязка загружает значение только один раз при инициализации и не обновляется при изменении источника.</sys:String>
+  <sys:String x:Key="OneTime_Example1_Title">Пример 1: Прямая одноразовая привязка</sys:String>
+  <sys:String x:Key="OneTime_Label_TextBox">Текстовое поле:</sys:String>
+  <sys:String x:Key="OneTime_TextBox_InitialValue">Начальное значение</sys:String>
+  <sys:String x:Key="OneTime_Label_LabelOneTime">Метка (OneTime):</sys:String>
+  <sys:String x:Key="OneTime_Note_TextBoxNoUpdate">Если изменить значение в TextBox, Label не изменится.</sys:String>
+  <sys:String x:Key="OneTime_Example2_Title">Пример 2: Одноразовая привязка через ViewModel</sys:String>
+  <sys:String x:Key="OneTime_Button_ChangeValues">Изменить значения в ViewModel</sys:String>
+  <sys:String x:Key="OneTime_Note_NoUpdate">Элементы с OneTime привязкой не обновятся!</sys:String>
+
+  <sys:String x:Key="OneWay_Title">Односторонняя привязка</sys:String>
+  <sys:String x:Key="OneWay_Description">Сравнение двух подходов: прямая привязка между элементами и привязка через ViewModel.</sys:String>
+  <sys:String x:Key="OneWay_Group_DirectBinding">1. Прямая привязка</sys:String>
+  <sys:String x:Key="OneWay_Direct_Description">Привязка напрямую от одного элемента UI к другому через ElementName.</sys:String>
+  <sys:String x:Key="OneWay_Label_TextBox">Текстовое поле:</sys:String>
+  <sys:String x:Key="OneWay_Label_TextBlock">Текстовый блок:</sys:String>
+  <sys:String x:Key="OneWay_Direct_TextBox_InitialText">Прямой текст</sys:String>
+  <sys:String x:Key="OneWay_Button_ChangeInCode">Изменить в коде</sys:String>
+  <sys:String x:Key="OneWay_Group_MvvmBinding">2. Привязка через MVVM</sys:String>
+  <sys:String x:Key="OneWay_Button_ChangeViaViewModel">Изменить через ViewModel</sys:String>
+
+  <sys:String x:Key="TwoWay_Title">Двухсторонняя привязка</sys:String>
+  <sys:String x:Key="TwoWay_Description">Двухсторонняя привязка позволяет синхронизировать данные в обе стороны.</sys:String>
+  <sys:String x:Key="TwoWay_Example1_Title">Пример 1: Прямая двусторонняя привязка между элементами</sys:String>
+  <sys:String x:Key="TwoWay_Label_TextBox1">Текстовое поле 1:</sys:String>
+  <sys:String x:Key="TwoWay_Label_TextBox2TwoWay">Текстовое поле 2 (TwoWay привязка):</sys:String>
+  <sys:String x:Key="TwoWay_Example2_Title">Пример 2: Двухсторонняя привязка через ViewModel</sys:String>
+  <sys:String x:Key="TwoWay_Group_TextBox1">Текстовое поле 1</sys:String>
+  <sys:String x:Key="TwoWay_Group_TextBox2">Текстовое поле 2</sys:String>
+  <sys:String x:Key="TwoWay_Group_CombinedText">Объединенный текст</sys:String>
+  <sys:String x:Key="TwoWay_Button_Swap">Поменять местами</sys:String>
+  <sys:String x:Key="TwoWay_Button_Clear">Очистить</sys:String>
+  <sys:String x:Key="TwoWay_Button_FillExample">Заполнить примером</sys:String>
+
+  <sys:String x:Key="Triggers_Title">Триггеры</sys:String>
+  <sys:String x:Key="Triggers_Description">Триггеры позволяют изменять свойства элементов при определенных условиях...</sys:String>
+  <sys:String x:Key="Triggers_Section_PropertyTrigger">1. Триггеры свойства</sys:String>
+  <sys:String x:Key="Triggers_Button_HoverCursor">Навести курсор</sys:String>
+  <sys:String x:Key="Triggers_Section_DataTrigger">2. Триггеры данных</sys:String>
+  <sys:String x:Key="Triggers_Checkbox_EnableButton">Включить кнопку</sys:String>
+  <sys:String x:Key="Triggers_Button_Button">Кнопка</sys:String>
+  <sys:String x:Key="Triggers_Section_MultiTrigger">3. Множественный триггер</sys:String>
+  <sys:String x:Key="Triggers_Button_HoverFocus">Навести + Фокус</sys:String>
+  <sys:String x:Key="Triggers_Section_EventTrigger">4. Триггеры события</sys:String>
+  <sys:String x:Key="Triggers_Section_MultiDataTrigger">5. Множественный триггер данных</sys:String>
+  <sys:String x:Key="Triggers_Label_Value">Значение:</sys:String>
+  <sys:String x:Key="Triggers_Label_Text">Текст:</sys:String>
+  <sys:String x:Key="Triggers_Instructions">Установите Slider на 50 и введите 'Триггер' в TextBox.</sys:String>
+  <sys:String x:Key="Triggers_ActivatedMessage">✓ ТРИГГЕР АКТИВИРОВАН! Оба условия выполнены!</sys:String>
+  <sys:String x:Key="Triggers_TriggerWord">Триггер</sys:String>
+
+  <sys:String x:Key="DefaultBinding_DefaultText">Значение по умолчанию</sys:String>
+  <sys:String x:Key="OneTime_InitialValue">Это значение загружается один раз</sys:String>
+  <sys:String x:Key="OneTime_StaticText">Статический текст</sys:String>
+  <sys:String x:Key="OneTime_ChangedValue">Измененное значение</sys:String>
+  <sys:String x:Key="OneTime_NewStaticText">Новый статический текст</sys:String>
+  <sys:String x:Key="OneWay_SourceText">Текст из ViewModel</sys:String>
+  <sys:String x:Key="OneWay_ChangedText">Привет</sys:String>
+  <sys:String x:Key="TwoWay_FirstText">Привет</sys:String>
+  <sys:String x:Key="TwoWay_SecondText">Мир</sys:String>
+  <sys:String x:Key="TwoWay_SetExample_First">Завершение</sys:String>
+  <sys:String x:Key="TwoWay_SetExample_Second">работы</sys:String>
+</ResourceDictionary>
