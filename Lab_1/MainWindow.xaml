@@ -16,12 +16,16 @@
         <DockPanel Grid.Row="0" Margin="16,12,16,0">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
                 <TextBlock Text="{DynamicResource MainWindow_LanguageLabel}" VerticalAlignment="Center"/>
-                <ComboBox x:Name="LanguageCombo" Width="160" Margin="8,0,20,0"
+                <ComboBox x:Name="LanguageCombo"
+                          Width="160"
+                          Margin="8,0,20,0"
                           SelectionChanged="LanguageCombo_OnSelectionChanged">
-                    <ComboBoxItem Tag="ru-RU" Content="{DynamicResource MainWindow_Language_Russian}" IsSelected="True"/>
-                    <ComboBoxItem Tag="en-US" Content="{DynamicResource MainWindow_Language_English}"/>
+                    <ComboBoxItem Tag="ru-RU"
+                                  Content="{DynamicResource MainWindow_Language_Russian}"
+                                  IsSelected="True" />
+                    <ComboBoxItem Tag="en-US"
+                                  Content="{DynamicResource MainWindow_Language_English}" />
                 </ComboBox>
-                
             </StackPanel>
         </DockPanel>
 
