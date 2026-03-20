@@ -55,6 +55,10 @@
               "target": "Package",
               "version": "[1.4.0, )"
             },
+            "CodingSeb.Localization.JsonFileLoader": {
+              "target": "Package",
+              "version": "[1.4.0, )"
+            },
             "CodingSeb.Localization.WPF": {
               "target": "Package",
               "version": "[1.4.1, )"

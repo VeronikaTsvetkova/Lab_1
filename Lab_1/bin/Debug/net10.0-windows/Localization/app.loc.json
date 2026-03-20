@@ -1,0 +1,330 @@
+﻿{
+    "MainWindow_Title":  {
+                             "ru":  "Лабораторная работа 1",
+                             "en":  "Lab Work 1"
+                         },
+    "MainWindow_Tab_DefaultBinding":  {
+                                          "ru":  "Привязка по умолчанию",
+                                          "en":  "Default Binding"
+                                      },
+    "MainWindow_Tab_TwoWayBinding":  {
+                                         "ru":  "Двухсторонняя привязка",
+                                         "en":  "Two-way Binding"
+                                     },
+    "MainWindow_Tab_OneTimeBinding":  {
+                                          "ru":  "Одноразовая привязка",
+                                          "en":  "One-time Binding"
+                                      },
+    "MainWindow_Tab_OneWayBinding":  {
+                                         "ru":  "Односторонняя привязка",
+                                         "en":  "One-way Binding"
+                                     },
+    "MainWindow_Tab_Triggers":  {
+                                    "ru":  "Триггеры",
+                                    "en":  "Triggers"
+                                },
+    "MainWindow_LanguageLabel":  {
+                                     "ru":  "Язык:",
+                                     "en":  "Language:"
+                                 },
+    "MainWindow_Language_Russian":  {
+                                        "ru":  "Русский",
+                                        "en":  "Russian"
+                                    },
+    "MainWindow_Language_English":  {
+                                        "ru":  "Английский",
+                                        "en":  "English"
+                                    },
+    "MainWindow_ShowMessageButton":  {
+                                         "ru":  "Показать сообщение",
+                                         "en":  "Show message"
+                                     },
+    "MainWindow_MessageTitle":  {
+                                    "ru":  "Сообщение",
+                                    "en":  "Message"
+                                },
+    "MainWindow_MessageBody":  {
+                                   "ru":  "Переключение языка работает динамически.",
+                                   "en":  "Language switching works dynamically."
+                               },
+    "DefaultBinding_Title":  {
+                                 "ru":  "Привязка по умолчанию",
+                                 "en":  "Default Binding"
+                             },
+    "DefaultBinding_Example1_Title":  {
+                                          "ru":  "Пример 1: Прямая привязка к элементам интерфейса",
+                                          "en":  "Example 1: Direct binding to UI elements"
+                                      },
+    "DefaultBinding_Label_TextBox":  {
+                                         "ru":  "Текстовое поле:",
+                                         "en":  "TextBox:"
+                                     },
+    "DefaultBinding_Label_LabelBound":  {
+                                            "ru":  "Метка (привязана к TextBox):",
+                                            "en":  "Label (bound to TextBox):"
+                                        },
+    "DefaultBinding_Example2_Title":  {
+                                          "ru":  "Пример 2: Привязка через ViewModel",
+                                          "en":  "Example 2: Binding via ViewModel"
+                                      },
+    "DefaultBinding_Label_TextBoxInt":  {
+                                            "ru":  "Текстовое поле (int):",
+                                            "en":  "TextBox (int):"
+                                        },
+    "DefaultBinding_Label_CheckBox":  {
+                                          "ru":  "Флажок:",
+                                          "en":  "CheckBox:"
+                                      },
+    "DefaultBinding_Label_ValuesHeader":  {
+                                              "ru":  "Отображение значений:",
+                                              "en":  "Displayed values:"
+                                          },
+    "DefaultBinding_Value_TextLabel":  {
+                                           "ru":  "Текст:",
+                                           "en":  "Text:"
+                                       },
+    "DefaultBinding_Value_NumberLabel":  {
+                                             "ru":  "Число:",
+                                             "en":  "Number:"
+                                         },
+    "DefaultBinding_Value_IsCheckedLabel":  {
+                                                "ru":  "Выбрано:",
+                                                "en":  "Checked:"
+                                            },
+    "OneTime_Title":  {
+                          "ru":  "Одноразовая привязка",
+                          "en":  "One-time Binding"
+                      },
+    "OneTime_Description":  {
+                                "ru":  "Одноразовая привязка загружает значение только один раз при инициализации и не обновляется при изменении источника.",
+                                "en":  "One-time binding loads a value only once during initialization and does not update when the source changes."
+                            },
+    "OneTime_Example1_Title":  {
+                                   "ru":  "Пример 1: Прямая одноразовая привязка",
+                                   "en":  "Example 1: Direct one-time binding"
+                               },
+    "OneTime_Label_TextBox":  {
+                                  "ru":  "Текстовое поле:",
+                                  "en":  "TextBox:"
+                              },
+    "OneTime_TextBox_InitialValue":  {
+                                         "ru":  "Начальное значение",
+                                         "en":  "Initial value"
+                                     },
+    "OneTime_Label_LabelOneTime":  {
+                                       "ru":  "Метка (OneTime):",
+                                       "en":  "Label (OneTime):"
+                                   },
+    "OneTime_Note_TextBoxNoUpdate":  {
+                                         "ru":  "Если изменить значение в TextBox, Label не изменится.",
+                                         "en":  "If you change the value in the TextBox, the Label will not change."
+                                     },
+    "OneTime_Example2_Title":  {
+                                   "ru":  "Пример 2: Одноразовая привязка через ViewModel",
+                                   "en":  "Example 2: One-time binding via ViewModel"
+                               },
+    "OneTime_Button_ChangeValues":  {
+                                        "ru":  "Изменить значения в ViewModel",
+                                        "en":  "Change values in ViewModel"
+                                    },
+    "OneTime_Note_NoUpdate":  {
+                                  "ru":  "Элементы с OneTime привязкой не обновятся!",
+                                  "en":  "Elements with OneTime binding will not update!"
+                              },
+    "OneWay_Title":  {
+                         "ru":  "Односторонняя привязка",
+                         "en":  "One-way Binding"
+                     },
+    "OneWay_Description":  {
+                               "ru":  "Сравнение двух подходов: прямая привязка между элементами и привязка через ViewModel.",
+                               "en":  "Comparison of two approaches: direct binding between elements and binding via ViewModel."
+                           },
+    "OneWay_Group_DirectBinding":  {
+                                       "ru":  "1. Прямая привязка",
+                                       "en":  "1. Direct binding"
+                                   },
+    "OneWay_Direct_Description":  {
+                                      "ru":  "Привязка напрямую от одного элемента UI к другому через ElementName.",
+                                      "en":  "Binding directly from one UI element to another via ElementName."
+                                  },
+    "OneWay_Label_TextBox":  {
+                                 "ru":  "Текстовое поле:",
+                                 "en":  "TextBox:"
+                             },
+    "OneWay_Label_TextBlock":  {
+                                   "ru":  "Текстовый блок:",
+                                   "en":  "TextBlock:"
+                               },
+    "OneWay_Direct_TextBox_InitialText":  {
+                                              "ru":  "Прямой текст",
+                                              "en":  "Direct text"
+                                          },
+    "OneWay_Button_ChangeInCode":  {
+                                       "ru":  "Изменить в коде",
+                                       "en":  "Change in code"
+                                   },
+    "OneWay_Group_MvvmBinding":  {
+                                     "ru":  "2. Привязка через MVVM",
+                                     "en":  "2. Binding via MVVM"
+                                 },
+    "OneWay_Button_ChangeViaViewModel":  {
+                                             "ru":  "Изменить через ViewModel",
+                                             "en":  "Change via ViewModel"
+                                         },
+    "TwoWay_Title":  {
+                         "ru":  "Двухсторонняя привязка",
+                         "en":  "Two-way Binding"
+                     },
+    "TwoWay_Description":  {
+                               "ru":  "Двухсторонняя привязка позволяет синхронизировать данные в обе стороны.",
+                               "en":  "Two-way binding allows you to synchronize data in both directions."
+                           },
+    "TwoWay_Example1_Title":  {
+                                  "ru":  "Пример 1: Прямая двусторонняя привязка между элементами",
+                                  "en":  "Example 1: Direct two-way binding between elements"
+                              },
+    "TwoWay_Label_TextBox1":  {
+                                  "ru":  "Текстовое поле 1:",
+                                  "en":  "TextBox 1:"
+                              },
+    "TwoWay_Label_TextBox2TwoWay":  {
+                                        "ru":  "Текстовое поле 2 (TwoWay привязка):",
+                                        "en":  "TextBox 2 (TwoWay binding):"
+                                    },
+    "TwoWay_Example2_Title":  {
+                                  "ru":  "Пример 2: Двухсторонняя привязка через ViewModel",
+                                  "en":  "Example 2: Two-way binding via ViewModel"
+                              },
+    "TwoWay_Group_TextBox1":  {
+                                  "ru":  "Текстовое поле 1",
+                                  "en":  "TextBox 1"
+                              },
+    "TwoWay_Group_TextBox2":  {
+                                  "ru":  "Текстовое поле 2",
+                                  "en":  "TextBox 2"
+                              },
+    "TwoWay_Group_CombinedText":  {
+                                      "ru":  "Объединенный текст",
+                                      "en":  "Combined text"
+                                  },
+    "TwoWay_Button_Swap":  {
+                               "ru":  "Поменять местами",
+                               "en":  "Swap"
+                           },
+    "TwoWay_Button_Clear":  {
+                                "ru":  "Очистить",
+                                "en":  "Clear"
+                            },
+    "TwoWay_Button_FillExample":  {
+                                      "ru":  "Заполнить примером",
+                                      "en":  "Fill with example"
+                                  },
+    "Triggers_Title":  {
+                           "ru":  "Триггеры",
+                           "en":  "Triggers"
+                       },
+    "Triggers_Description":  {
+                                 "ru":  "Триггеры позволяют изменять свойства элементов при определенных условиях...",
+                                 "en":  "Triggers allow you to change element properties under certain conditions..."
+                             },
+    "Triggers_Section_PropertyTrigger":  {
+                                             "ru":  "1. Триггеры свойства",
+                                             "en":  "1. Property trigger"
+                                         },
+    "Triggers_Button_HoverCursor":  {
+                                        "ru":  "Навести курсор",
+                                        "en":  "Hover cursor"
+                                    },
+    "Triggers_Section_DataTrigger":  {
+                                         "ru":  "2. Триггеры данных",
+                                         "en":  "2. Data trigger"
+                                     },
+    "Triggers_Checkbox_EnableButton":  {
+                                           "ru":  "Включить кнопку",
+                                           "en":  "Enable button"
+                                       },
+    "Triggers_Button_Button":  {
+                                   "ru":  "Кнопка",
+                                   "en":  "Button"
+                               },
+    "Triggers_Section_MultiTrigger":  {
+                                          "ru":  "3. Множественный триггер",
+                                          "en":  "3. Multi trigger"
+                                      },
+    "Triggers_Button_HoverFocus":  {
+                                       "ru":  "Навести + Фокус",
+                                       "en":  "Hover + Focus"
+                                   },
+    "Triggers_Section_EventTrigger":  {
+                                          "ru":  "4. Триггеры события",
+                                          "en":  "4. Event trigger"
+                                      },
+    "Triggers_Section_MultiDataTrigger":  {
+                                              "ru":  "5. Множественный триггер данных",
+                                              "en":  "5. Multi-data trigger"
+                                          },
+    "Triggers_Label_Value":  {
+                                 "ru":  "Значение:",
+                                 "en":  "Value:"
+                             },
+    "Triggers_Label_Text":  {
+                                "ru":  "Текст:",
+                                "en":  "Text:"
+                            },
+    "Triggers_Instructions":  {
+                                  "ru":  "Установите Slider на 50 и введите \u0027Триггер\u0027 в TextBox.",
+                                  "en":  "Set the Slider to 50 and type \u0027Trigger\u0027 in the TextBox."
+                              },
+    "Triggers_ActivatedMessage":  {
+                                      "ru":  "✓ ТРИГГЕР АКТИВИРОВАН! Оба условия выполнены!",
+                                      "en":  "✓ TRIGGER ACTIVATED! Both conditions are met!"
+                                  },
+    "Triggers_TriggerWord":  {
+                                 "ru":  "Триггер",
+                                 "en":  "Trigger"
+                             },
+    "DefaultBinding_DefaultText":  {
+                                       "ru":  "Значение по умолчанию",
+                                       "en":  "Default value"
+                                   },
+    "OneTime_InitialValue":  {
+                                 "ru":  "Это значение загружается один раз",
+                                 "en":  "This value is loaded once"
+                             },
+    "OneTime_StaticText":  {
+                               "ru":  "Статический текст",
+                               "en":  "Static text"
+                           },
+    "OneTime_ChangedValue":  {
+                                 "ru":  "Измененное значение",
+                                 "en":  "Changed value"
+                             },
+    "OneTime_NewStaticText":  {
+                                  "ru":  "Новый статический текст",
+                                  "en":  "New static text"
+                              },
+    "OneWay_SourceText":  {
+                              "ru":  "Текст из ViewModel",
+                              "en":  "Text from ViewModel"
+                          },
+    "OneWay_ChangedText":  {
+                               "ru":  "Привет",
+                               "en":  "Hello"
+                           },
+    "TwoWay_FirstText":  {
+                             "ru":  "Привет",
+                             "en":  "Hello"
+                         },
+    "TwoWay_SecondText":  {
+                              "ru":  "Мир",
+                              "en":  "World"
+                          },
+    "TwoWay_SetExample_First":  {
+                                    "ru":  "Завершение",
+                                    "en":  "Completion"
+                                },
+    "TwoWay_SetExample_Second":  {
+                                     "ru":  "работы",
+                                     "en":  "work"
+                                 }
+}
