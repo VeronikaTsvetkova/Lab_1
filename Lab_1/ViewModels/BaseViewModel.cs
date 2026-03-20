@@ -26,7 +26,7 @@ namespace Lab_1.ViewModels
         }
 
         /// <summary>
-        /// Устанавливает значение поля и вызывает событие <see cref="PropertyChanged"/>, если новое значение отличается от текущего
+        /// Установка значения поля и вызов события <see cref="PropertyChanged"/>, если новое значение отличается от текущего
         /// </summary>
         protected bool SetProperty<T>(ref T field, T value, [CallerMemberName] string? propertyName = null)
         {

@@ -1,4 +1,5 @@
 using System.Windows.Controls;
+using CodingSeb.Localization;
 using Lab_1.ViewModels;
 
 namespace Lab_1.Views
@@ -12,6 +13,13 @@ namespace Lab_1.Views
         {
             InitializeComponent();
             DataContext = new OneTimeBindingViewModel();
+            UpdateLocalizedText();
+            Loc.Instance.CurrentLanguageChanged += (_, __) => UpdateLocalizedText();
+        }
+
+        private void UpdateLocalizedText()
+        {
+            OneTimeSourceTextBox.Text = Loc.Tr("OneTime_TextBox_InitialValue");
         }
     }
 }

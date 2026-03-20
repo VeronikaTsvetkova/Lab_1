@@ -68,3 +68,6 @@ C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.genruntimec
 C:\Users\l1roi\Downloads\Lab_1\Lab_1\obj\Debug\net10.0-windows\ref\Lab_1.dll
 C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Theme.baml
 C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\App.baml
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\obj\Debug\net10.0-windows\Lab_1.sourcelink.json
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\CodingSeb.Localization.dll
+C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\bin\Debug\net10.0-windows\CodingSeb.Localization.WPF.dll

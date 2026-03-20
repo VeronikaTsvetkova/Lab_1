@@ -1,68 +1,81 @@
-using System.Windows.Input;
+﻿using System.Windows.Input;
+using CodingSeb.Localization;
 
 namespace Lab_1.ViewModels
 {
     /// <summary>
-    /// ViewModel для демонстрации одноразовой привязки
-    /// Без использования CommunityToolkit.MVVM
+    /// Модель представления для демонстрации режима однократной привязки 
+    /// Содержит свойства, значения которых устанавливаются при инициализации, но могут быть изменены
+    /// с помощью команды, поддерживает обновление локализованных строк при смене языка
     /// </summary>
     public class OneTimeBindingViewModel : BaseViewModel
     {
-        private string _initialValue = "Это значение загружается один раз";
-
-        private string _staticText = "Статический текст";
-
-        private int _initialNumber = 100;
-
         /// <summary>
-        /// Получает или устанавливает начальное строковое значение, предназначенное для демонстрации одноразовой привязки
+        /// Поле для хранения значения свойства <see cref="InitialValue"/>
+        /// </summary>
+        private string _initialValue = Loc.Tr("OneTime_InitialValue");
+        /// <summary>
+        /// Поле для хранения значения свойства <see cref="StaticText"/>
+        /// </summary>
+        private string _staticText = Loc.Tr("OneTime_StaticText");
+        /// <summary>
+        /// Поле для хранения значения свойства <see cref="InitialNumber"/>
+        /// </summary>
+        private int _initialNumber = 100;
+        /// <summary>
+        /// Получает или задаёт начальное строковое значение, которое используется для демонстрации однократной привязки
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public string InitialValue
         {
             get => _initialValue;
             set => SetProperty(ref _initialValue, value);
         }
-
         /// <summary>
-        /// Получает или устанавливает статический текст
+        /// Получает или задаёт статический текст, который также участвует в привязке одноратной привязке
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public string StaticText
         {
             get => _staticText;
             set => SetProperty(ref _staticText, value);
         }
-
         /// <summary>
-        /// Получает или устанавливает начальное числовое значение
+        /// Получает или задаёт начальное числовое значение для демонстрации привязки
+        /// При изменении вызов события PropertyChanged
         /// </summary>
         public int InitialNumber
         {
             get => _initialNumber;
             set => SetProperty(ref _initialNumber, value);
         }
-
         /// <summary>
-        /// Команда для изменения всех свойств ViewModel.
-        /// При выполнении заменяет текущие значения на новые, чтобы проверить, обновятся ли элементы интерфейса при одноразовой привязке
+        /// Команда для изменения значений свойств
+        /// Выполняет метод <see cref="ChangeValues"/>
         /// </summary>
         public ICommand ChangeValuesCommand { get; }
-
         /// <summary>
         /// Инициализация нового экземпляра класса <see cref="OneTimeBindingViewModel"/>
-        /// Создание команды <see cref="ChangeValuesCommand"/>, которая вызывает метод <see cref="ChangeValues"/>
+        /// Создание команды <see cref="ChangeValuesCommand"/> и подписка на событие изменения языка для обновления локализованных строк
         /// </summary>
         public OneTimeBindingViewModel()
         {
             ChangeValuesCommand = new RelayCommand(ChangeValues);
+            Loc.Instance.CurrentLanguageChanged += (_, __) =>
+            {
+                InitialValue = Loc.Tr("OneTime_InitialValue");
+                StaticText = Loc.Tr("OneTime_StaticText");
+            };
         }
-
         /// <summary>
-        /// Изменение значений всех свойств ViewModel на новые
+        /// Изменение значений свойств на новые, демонстрируя обновление данных 
+        /// даже при использовании OneTime Binding (обновление в ViewModel не приводит
+        /// к автоматическому обновлению в представлении, если привязка была OneTime)
         /// </summary>
         private void ChangeValues()
         {
-            InitialValue = "Измененное значение";
-            StaticText = "Новый статический текст";
+            InitialValue = Loc.Tr("OneTime_ChangedValue");
+            StaticText = Loc.Tr("OneTime_NewStaticText");
             InitialNumber = 999;
         }
     }

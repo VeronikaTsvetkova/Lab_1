@@ -12,9 +12,9 @@ TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_O
 C:\Users\Veronika\Desktop\2 курс\Lab_1\Lab_1\App.xaml
 7-1349891857
 
-181251313714
-2071627822013
+19-1440472022
+2091925942098
 MainWindow.xaml;Theme.xaml;Views\DefaultBindingView.xaml;Views\OneTimeBindingView.xaml;Views\OneWayBindingView.xaml;Views\TriggersView.xaml;Views\TwoWayBindingView.xaml;
 
-False
+True
 

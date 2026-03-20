@@ -1,20 +1,21 @@
-using System.Windows.Input;
+﻿using System.Windows.Input;
+using CodingSeb.Localization;
 
 namespace Lab_1.ViewModels
 {
     /// <summary>
-    /// ViewModel для демонстрации двухсторонней привязки
-    /// Без использования CommunityToolkit.MVVM
+    /// Модель представления для демонстрации двусторонней привязки данных (TwoWay Binding)
+    /// Содержит два текстовых поля, которые могут редактироваться пользователем,
+    /// а также команды для обмена значений, очистки и установки примера
+    /// Поддерживает локализацию и обновление при смене языка
     /// </summary>
     public class TwoWayBindingViewModel : BaseViewModel
     {
-        private string _firstText = "Привет";
-
-        private string _secondText = "Мир";
-
+        private string _firstText = Loc.Tr("TwoWay_FirstText");
+        private string _secondText = Loc.Tr("TwoWay_SecondText");
         /// <summary>
-        /// Получает или устанавливает первое текстовое значение
-        /// При изменении вызывает уведомление об изменении свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
+        /// Получает или задаёт первый текст
+        /// При изменении вызов обновления свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
         /// </summary>
         public string FirstText
         {
@@ -28,10 +29,9 @@ namespace Lab_1.ViewModels
                 }
             }
         }
-
         /// <summary>
-        /// Получает или устанавливает второе текстовое значение
-        /// При изменении вызывает уведомление об изменении свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
+        /// Получает или задаёт второй текст
+        /// При изменении вызов обновления свойств <see cref="DisplayText"/> и <see cref="CharacterCount"/>
         /// </summary>
         public string SecondText
         {
@@ -45,72 +45,67 @@ namespace Lab_1.ViewModels
                 }
             }
         }
-
         /// <summary>
-        /// Получает объединённую строку из <see cref="FirstText"/> и <see cref="SecondText"/>, разделённых пробелом
+        /// Возвращает объединённую строку из <see cref="FirstText"/> и <see cref="SecondText"/> через пробел
+        /// Используется для отображения в интерфейсе
         /// </summary>
         public string DisplayText => $"{FirstText} {SecondText}";
-
         /// <summary>
-        /// Получает количество символов в <see cref="DisplayText"/>
+        /// Возвращает общее количество символов в <see cref="DisplayText"/>
         /// </summary>
         public int CharacterCount => DisplayText.Length;
-
         /// <summary>
         /// Команда для обмена значениями между <see cref="FirstText"/> и <see cref="SecondText"/>
-        /// При выполнении вызывает метод <see cref="SwapText"/>
         /// </summary>
         public ICommand SwapTextCommand { get; }
-
         /// <summary>
         /// Команда для очистки обоих текстовых полей
-        /// При выполнении вызывает метод <see cref="Clear"/>
         /// </summary>
         public ICommand ClearCommand { get; }
-
         /// <summary>
-        /// Команда для установки примера текста в оба поля
-        /// При выполнении вызывает метод <see cref="SetExample"/>
+        /// Команда для установки примера текста из локализованных ресурсов
         /// </summary>
-        public ICommand SetExampleCommand { get; }
 
+        public ICommand SetExampleCommand { get; }
         /// <summary>
         /// Инициализация нового экземпляра класса <see cref="TwoWayBindingViewModel"/>
-        /// Создание команд <see cref="SwapTextCommand"/>, <see cref="ClearCommand"/> и <see cref="SetExampleCommand"/>
+        /// Создание команд и подписка на событие изменения языка для обновления текстов
         /// </summary>
+
         public TwoWayBindingViewModel()
         {
             SwapTextCommand = new RelayCommand(SwapText);
             ClearCommand = new RelayCommand(Clear);
             SetExampleCommand = new RelayCommand(SetExample);
-        }
 
+            Loc.Instance.CurrentLanguageChanged += (_, __) =>
+            {
+                FirstText = Loc.Tr("TwoWay_FirstText");
+                SecondText = Loc.Tr("TwoWay_SecondText");
+            };
+        }
         /// <summary>
-        /// Обменивает значения свойств <see cref="FirstText"/> и <see cref="SecondText"/>
-        /// Использует кортеж для одновременного присваивания
+        /// Выполнение обмена значениями между <see cref="FirstText"/> и <see cref="SecondText"/>
         /// </summary>
         private void SwapText()
         {
             (FirstText, SecondText) = (SecondText, FirstText);
         }
-
         /// <summary>
-        /// Очищает оба текстовых поля, устанавливая <see cref="FirstText"/> и <see cref="SecondText"/> в пустую строку
+        /// Очищает оба текстовых поля, устанавливая пустые строки
         /// </summary>
         private void Clear()
         {
             FirstText = string.Empty;
             SecondText = string.Empty;
         }
-
         /// <summary>
-        /// Устанавливает пример текста: <see cref="FirstText"/> = "Завершение", <see cref="SecondText"/> = "работы"
+        /// Установка примера текста из локализованных ресурсов с использованием ключей "TwoWay_SetExample_First" и "TwoWay_SetExample_Second"
         /// </summary>
         private void SetExample()
         {
-            FirstText = "Завершение";
-            SecondText = "работы";
+            FirstText = Loc.Tr("TwoWay_SetExample_First");
+            SecondText = Loc.Tr("TwoWay_SetExample_Second");
         }
-
     }
 }
